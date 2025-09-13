@@ -1,0 +1,4 @@
+pandas
+openpyxl   # for exporting DataFrame to Excel
+PyMuPDF    # fitz for PDF processing
+python-docx
